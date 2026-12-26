@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni1E98" format="2">
+  <advance width="640"/>
+  <unicode hex="1E98"/>
+  <anchor x="640" y="0" name="blwm"/>
+  <anchor x="640" y="832" name="abvm"/>
+  <outline>
+    <component base="uni030A" xOffset="576" yOffset="-128"/>
+    <component base="w"/>
+  </outline>
+</glyph>

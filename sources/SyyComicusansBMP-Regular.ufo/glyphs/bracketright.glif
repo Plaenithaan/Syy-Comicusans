@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bracketright" format="2">
+  <advance width="384"/>
+  <unicode hex="005D"/>
+  <anchor x="384" y="640" name="abvm"/>
+  <anchor x="384" y="0" name="blwm"/>
+  <outline>
+    <contour>
+      <point x="320" y="-256" type="line"/>
+      <point x="64" y="-256" type="line"/>
+      <point x="64" y="-128" type="line"/>
+      <point x="192" y="-128" type="line"/>
+      <point x="192" y="512" type="line"/>
+      <point x="64" y="512" type="line"/>
+      <point x="64" y="640" type="line"/>
+      <point x="320" y="640" type="line"/>
+    </contour>
+  </outline>
+</glyph>

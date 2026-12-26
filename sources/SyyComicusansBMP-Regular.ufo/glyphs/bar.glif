@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bar" format="2">
+  <advance width="320"/>
+  <unicode hex="007C"/>
+  <anchor x="320" y="2" name="blwm"/>
+  <anchor x="320" y="578" name="abvm"/>
+  <outline>
+    <contour>
+      <point x="256" y="-256" type="line"/>
+      <point x="128" y="-256" type="line"/>
+      <point x="128" y="640" type="line"/>
+      <point x="256" y="640" type="line"/>
+    </contour>
+  </outline>
+</glyph>
