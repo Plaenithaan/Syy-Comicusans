@@ -5,18 +5,18 @@ This font is developed using [FontForge](https://github.com/fontforge/fontforge)
 We recommend contributing to the original FontForge `.sfd` files rather than the `.ufo` exports.
 
 - `SyyComicusansBMP-Regular.sfd`:  
-  `Syy Comicusans Regular`, based on แซนส์ used in-game
+  `Syy Comicusans BMP Regular`, based on แซนส์ used in-game
 
 
 ## Glyph Guidelines
 
 - **Units Per Em:** 1024
-- **Width alignment:** Glyphs must pixel-fit at 72 DPI at a point size of 16 or any multiple of 32.
+- **Width alignment:** Glyphs must pixel-fit at 72 DPI at a point size of 16 or any multiple of 64.
 - **Coordinates:** All outlines must use **integer coordinates** — no floating-point values.
 - **Extrema points:** Glyphs must have **no missing extrema**; all extreme points must be present.
 - **Curve format:** All outlines in the `fore` layer must use **cubic curves**.  
   (I'm not sure why FontForge's Simplify function doesn't work when using quadratic curves.)
-- **Kerning:** Values must be multiples of 32.
+- **Kerning:** Values must be multiples of 64.
 - **Overlaps:** When building, overlaps **must be merged** using `--overlaps-backend pathops`.
   - This is not required for source files, which could remain decomposed.
 - **Accented characters:** Generate accented characters using `ff_accent.py` when exporting to UFO.  
